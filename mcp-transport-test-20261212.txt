@@ -1,0 +1,2 @@
+Toolbox MCP remote integration validation — 2026-12-12.
+Isolated Website test branch only.
